@@ -1,0 +1,26 @@
+{
+  "name": "yakboon-portfolio",
+  "version": "1.0.0",
+  "description": "UX/UI Designer Portfolio",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vuepress dev docs",
+    "docs:build": "vuepress build docs",
+    "deploy": "sh deploy.sh"
+  },
+  "keywords": [
+    "portfolio",
+    "vuepress"
+  ],
+  "author": "Yakboon",
+  "license": "MIT",
+  "devDependencies": {
+    "@vuepress/bundler-vite": "^2.0.0-rc.24",
+    "@vuepress/client": "^2.0.0-rc.0",
+    "@vuepress/theme-default": "^2.0.0-rc.112",
+    "sass-embedded": "^1.93.2",
+    "vue": "^3.3.0",
+    "vuepress": "^2.0.0-rc.0"
+  }
+}
